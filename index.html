@@ -3,711 +3,653 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="AB Induction — Advanced Induction Heating Machine Technology. Faridabad, India." />
-  <title>AB Induction — Advanced Induction Heating Machine Technology</title>
+  <meta name="description" content="Bloom MMA & Fitness — MMA, Boxing, Muay Thai, Brazilian Jiu-Jitsu & Wrestling in Allen Park, MI. Led by Bellator veteran Jesse Bazzi. All ages, all levels. First class free — (313) 989-9222." />
+  <meta name="theme-color" content="#e31b23" />
+  <meta property="og:title" content="Bloom MMA & Fitness — Allen Park, MI" />
+  <meta property="og:description" content="MMA · Boxing · Muay Thai · Jiu-Jitsu · Wrestling. Train with Bellator veteran Jesse Bazzi in the 313. First class free." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.bloommma313.com" />
+  <title>Bloom MMA &amp; Fitness — MMA, Boxing, Muay Thai, BJJ &amp; Wrestling in Allen Park, MI</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='20,3 44,3 61,20 61,44 44,61 20,61 3,44 3,20' fill='%23070708' stroke='%23e31b23' stroke-width='5'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial' font-size='28' font-weight='900' fill='%23f4f2ee' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Barlow+Condensed:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "Bloom MMA & Fitness",
+    "url": "https://www.bloommma313.com",
+    "telephone": "+1-313-989-9222",
+    "email": "bloommma313@gmail.com",
+    "foundingDate": "2022",
+    "founder": { "@type": "Person", "name": "Jesse Bazzi" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5903 Allen Rd",
+      "addressLocality": "Allen Park",
+      "addressRegion": "MI",
+      "postalCode": "48101",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://www.instagram.com/bloom_mma/",
+      "https://www.facebook.com/p/Bloom-MMA-Fitness-100085902660510/"
+    ]
+  }
+  </script>
 </head>
 <body>
 
-  <!-- ========== Cursor glow & ambient FX ========== -->
-  <div class="cursor-glow" id="cursorGlow"></div>
-  <div class="grid-bg" aria-hidden="true"></div>
-  <div class="ambient-orbs" aria-hidden="true">
-    <span class="orb orb-1"></span>
-    <span class="orb orb-2"></span>
-    <span class="orb orb-3"></span>
-  </div>
-
-  <!-- ========== Navigation ========== -->
-  <header class="nav" id="nav">
-    <a href="#hero" class="brand">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 40 40" width="28" height="28">
-          <defs>
-            <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
-              <stop offset="0%" stop-color="#ff6a3d"/>
-              <stop offset="100%" stop-color="#ffb84d"/>
-            </linearGradient>
-          </defs>
-          <circle cx="20" cy="20" r="18" fill="none" stroke="url(#bg)" stroke-width="2"/>
-          <path d="M11 26 L20 9 L29 26 M14.5 20 H25.5" stroke="url(#bg)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- ===== Cage-door intro (slides open like the octagon gate) ===== -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-half intro-left"></div>
+    <div class="intro-half intro-right"></div>
+    <div class="intro-stamp">
+      <span class="intro-logo">
+        <svg viewBox="0 0 64 64" width="54" height="54" aria-hidden="true">
+          <polygon points="20,3 44,3 61,20 61,44 44,61 20,61 3,44 3,20" fill="none" stroke="#e31b23" stroke-width="4"/>
+          <path d="M22 40 V26 q0 -6 5 -6 t5 6 M32 40 V26 q0 -6 5 -6 t5 6 v14" fill="none" stroke="#f4f2ee" stroke-width="3.5" stroke-linecap="round"/>
         </svg>
       </span>
-      <span class="brand-text">AB <em>Induction</em></span>
+      <strong>BLOOM&nbsp;MMA</strong>
+      <em>ALLEN PARK · MICHIGAN · EST. 2022</em>
+    </div>
+  </div>
+
+  <!-- Ambient FX -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="brand" aria-label="Bloom MMA & Fitness — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="34" height="34">
+          <polygon points="20,3 44,3 61,20 61,44 44,61 20,61 3,44 3,20" fill="none" stroke="#e31b23" stroke-width="4"/>
+          <path d="M22 40 V26 q0 -6 5 -6 t5 6 M32 40 V26 q0 -6 5 -6 t5 6 v14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">BLOOM <em>MMA</em><small>ALLEN PARK · 313</small></span>
     </a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#hero">Home</a>
-      <a href="#industries">Industries</a>
-      <a href="#products">Products</a>
-      <a href="#capabilities">Capabilities</a>
-      <a href="#simulation">Live Console</a>
-      <a href="#presence">Presence</a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#disciplines">Disciplines</a>
+      <a href="#why">Why Bloom</a>
+      <a href="#coach">Coach</a>
+      <a href="#schedule">Fight Card</a>
+      <a href="#timer">Round Timer</a>
+      <a href="#memberships">Memberships</a>
       <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-red btn-small nav-cta"><span>Free First Class</span></a>
     </nav>
-    <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+
+    <button class="hamburger" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
   </header>
 
-  <!-- ========== Hero ========== -->
-  <section id="hero" class="hero">
-    <div class="hero-bg" aria-hidden="true">
-      <div class="hero-machine">
-        <!-- Stylized SVG of an induction coil + workpiece, reacting to scroll -->
-        <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <radialGradient id="heat" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#ffe1a8" stop-opacity="1"/>
-              <stop offset="35%" stop-color="#ff7a18" stop-opacity=".85"/>
-              <stop offset="70%" stop-color="#ff2a00" stop-opacity=".25"/>
-              <stop offset="100%" stop-color="#220500" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="metal" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0%" stop-color="#3a3f55"/>
-              <stop offset="100%" stop-color="#0d101a"/>
-            </linearGradient>
-            <filter id="blur1"><feGaussianBlur stdDeviation="6"/></filter>
-          </defs>
-          <!-- heat halo -->
-          <circle cx="400" cy="400" r="260" fill="url(#heat)" class="heat-pulse"/>
-          <!-- coil rings -->
-          <g class="coil" stroke="#ffb84d" fill="none" stroke-linecap="round">
-            <ellipse cx="400" cy="320" rx="180" ry="38" stroke-width="6"/>
-            <ellipse cx="400" cy="370" rx="180" ry="38" stroke-width="6" opacity=".9"/>
-            <ellipse cx="400" cy="420" rx="180" ry="38" stroke-width="6" opacity=".75"/>
-            <ellipse cx="400" cy="470" rx="180" ry="38" stroke-width="6" opacity=".6"/>
-          </g>
-          <!-- workpiece -->
-          <rect x="385" y="220" width="30" height="360" rx="6" fill="url(#metal)" class="workpiece"/>
-          <rect x="385" y="220" width="30" height="360" rx="6" fill="url(#heat)" filter="url(#blur1)" class="workpiece-glow"/>
-          <!-- particles -->
-          <g class="sparks">
-            <circle cx="380" cy="260" r="2" fill="#ffd791"/>
-            <circle cx="430" cy="350" r="1.5" fill="#ffb27a"/>
-            <circle cx="370" cy="430" r="2.5" fill="#ffe7b8"/>
-            <circle cx="440" cy="500" r="1.8" fill="#ffb27a"/>
-            <circle cx="395" cy="560" r="2" fill="#ffd791"/>
-          </g>
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero cage">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-313">313</span>
+        <svg class="hero-octagon" viewBox="0 0 200 200">
+          <polygon points="60,6 140,6 194,60 194,140 140,194 60,194 6,140 6,60" fill="none" stroke="#e31b23" stroke-width="1.2" opacity=".55"/>
+          <polygon points="60,6 140,6 194,60 194,140 140,194 60,194 6,140 6,60" fill="none" stroke="#f4f2ee" stroke-width=".4" opacity=".25" transform="rotate(22.5 100 100) scale(.82) translate(22 22)"/>
         </svg>
-      </div>
-      <div class="hero-overlay"></div>
-    </div>
-
-    <div class="hero-content">
-      <p class="eyebrow"><span class="dot"></span> ESTD. Faridabad, India</p>
-      <h1 class="hero-title">
-        <span>Advanced</span>
-        <span class="gradient-text">Induction Heating</span>
-        <span>Machine Technology.</span>
-      </h1>
-      <p class="hero-sub">
-        Engineered for precision. Built for performance. Tuned for scale.
-        AB Induction designs and manufactures industrial induction heating, hardening,
-        electroplating, and laser systems for manufacturers who refuse compromise.
-      </p>
-      <div class="hero-cta">
-        <a href="#products" class="btn btn-primary">
-          Explore Products
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <a href="#contact" class="btn btn-ghost">Contact Us</a>
+        <span class="spotlight spot-l"></span>
+        <span class="spotlight spot-r"></span>
       </div>
 
-      <div class="hero-meta">
-        <div><strong>Induction</strong><span>Heating · Hardening</span></div>
-        <div><strong>Laser</strong><span>Welding · Hardening</span></div>
-        <div><strong>Power</strong><span>Electroplating Rectifiers</span></div>
-      </div>
-    </div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span> ALLEN PARK, MICHIGAN &nbsp;·&nbsp; FIGHTING OUT OF THE 313 &nbsp;·&nbsp; EST. 2022</p>
 
-    <a href="#industries" class="scroll-indicator" aria-label="Scroll to next section">
-      <span></span>
-    </a>
-  </section>
+          <h1 class="hero-title" aria-label="Train. Fight. Bloom.">
+            <span class="ht-line ht-stroke">TRAIN.</span>
+            <span class="ht-line ht-solid">FIGHT.</span>
+            <span class="ht-line ht-red">BLOOM.</span>
+          </h1>
 
-  <!-- ========== Industries (horizontal marquee) ========== -->
-  <section id="industries" class="industries">
-    <div class="section-head">
-      <p class="kicker">/01 — Industries Served</p>
-      <h2>Powering manufacturing<br/><span class="gradient-text">across heavy industry.</span></h2>
-    </div>
+          <p class="hero-sub">
+            MMA, boxing, Muay Thai, jiu-jitsu and wrestling under one roof in Allen Park.
+            Real coaching from a Bellator veteran — for every level, from first-timers to fight night,
+            ages 5 to 65+.
+          </p>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Automotive</span><span>·</span>
-        <span>Forging</span><span>·</span>
-        <span>Heat Treatment</span><span>·</span>
-        <span>Electroplating</span><span>·</span>
-        <span>Tooling &amp; Dies</span><span>·</span>
-        <span>Heavy Engineering</span><span>·</span>
-        <span>Fabrication</span><span>·</span>
-        <span>Surface Hardening</span><span>·</span>
-        <!-- duplicate for seamless loop -->
-        <span>Automotive</span><span>·</span>
-        <span>Forging</span><span>·</span>
-        <span>Heat Treatment</span><span>·</span>
-        <span>Electroplating</span><span>·</span>
-        <span>Tooling &amp; Dies</span><span>·</span>
-        <span>Heavy Engineering</span><span>·</span>
-        <span>Fabrication</span><span>·</span>
-        <span>Surface Hardening</span><span>·</span>
-      </div>
-    </div>
-
-    <div class="industries-grid">
-      <article class="ind-card reveal" data-tilt>
-        <div class="ind-icon">
-          <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30 L10 22 L18 18 H30 L38 22 L42 30 V36 H6 Z"/><circle cx="14" cy="36" r="4"/><circle cx="34" cy="36" r="4"/><path d="M14 22 L18 18"/></svg>
-        </div>
-        <h3>Automotive</h3>
-        <p>Hardening of shafts, gears, axles &amp; powertrain components.</p>
-      </article>
-      <article class="ind-card reveal" data-tilt>
-        <div class="ind-icon">
-          <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 38 L24 8 L40 38 Z"/><path d="M16 38 L24 22 L32 38"/></svg>
-        </div>
-        <h3>Forging</h3>
-        <p>Billet pre-heating with rapid, repeatable thermal profiles.</p>
-      </article>
-      <article class="ind-card reveal" data-tilt>
-        <div class="ind-icon">
-          <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 36 H38 V14 H10 Z"/><path d="M16 14 V8 H32 V14"/><path d="M10 22 H38 M10 30 H38"/></svg>
-        </div>
-        <h3>Heat Treatment</h3>
-        <p>Surface and through-hardening for precision metallurgy.</p>
-      </article>
-      <article class="ind-card reveal" data-tilt>
-        <div class="ind-icon">
-          <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14 H40 V34 H8 Z"/><path d="M14 14 V34 M22 14 V34 M30 14 V34"/><path d="M8 14 L24 6 L40 14"/></svg>
-        </div>
-        <h3>Electroplating</h3>
-        <p>Stable, high-efficiency rectifier supply for plating lines.</p>
-      </article>
-      <article class="ind-card reveal" data-tilt>
-        <div class="ind-icon">
-          <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="14"/><circle cx="24" cy="24" r="6"/><path d="M24 4 V12 M24 36 V44 M4 24 H12 M36 24 H44"/></svg>
-        </div>
-        <h3>Tooling &amp; Dies</h3>
-        <p>Selective hardening of cutting edges and tool surfaces.</p>
-      </article>
-      <article class="ind-card reveal" data-tilt>
-        <div class="ind-icon">
-          <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 38 H42"/><path d="M10 38 V20 H22 V38"/><path d="M26 38 V14 H38 V38"/><path d="M14 26 H18 M30 22 H34 M30 28 H34"/></svg>
-        </div>
-        <h3>Heavy Engineering</h3>
-        <p>Custom-engineered platforms for large-scale production.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ========== Products ========== -->
-  <section id="products" class="products">
-    <div class="section-head">
-      <p class="kicker">/02 — Product Universe</p>
-      <h2>One platform.<br/><span class="gradient-text">Every thermal challenge.</span></h2>
-      <p class="lead">Click any product for technical detail.</p>
-    </div>
-
-    <div class="product-grid">
-      <article class="product-card reveal" data-product="ihm" data-tilt>
-        <div class="product-visual" style="--accent:#ff7a18;">
-          <svg viewBox="0 0 200 200">
-            <ellipse cx="100" cy="80" rx="60" ry="14" fill="none" stroke="currentColor" stroke-width="3"/>
-            <ellipse cx="100" cy="100" rx="60" ry="14" fill="none" stroke="currentColor" stroke-width="3" opacity=".8"/>
-            <ellipse cx="100" cy="120" rx="60" ry="14" fill="none" stroke="currentColor" stroke-width="3" opacity=".6"/>
-            <rect x="94" y="50" width="12" height="120" rx="3" fill="currentColor" opacity=".25"/>
-            <circle cx="100" cy="110" r="55" fill="url(#g1)" opacity=".25"/>
-            <defs><radialGradient id="g1"><stop offset="0%" stop-color="#ffb84d"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Induction Heating Machine</h3>
-          <p>Solid-state heating systems with optimized coil topology.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="ihardening" data-tilt>
-        <div class="product-visual" style="--accent:#ff5a3d;">
-          <svg viewBox="0 0 200 200">
-            <rect x="40" y="30" width="120" height="140" rx="10" fill="none" stroke="currentColor" stroke-width="3"/>
-            <rect x="60" y="55" width="80" height="90" rx="4" fill="none" stroke="currentColor" stroke-width="2" opacity=".6"/>
-            <circle cx="100" cy="100" r="22" fill="none" stroke="currentColor" stroke-width="2"/>
-            <circle cx="100" cy="100" r="6" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Induction Hardening Machine</h3>
-          <p>Vertical &amp; horizontal scanners for precision case hardening.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="vscan" data-tilt>
-        <div class="product-visual" style="--accent:#ffb84d;">
-          <svg viewBox="0 0 200 200">
-            <rect x="80" y="20" width="40" height="160" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/>
-            <rect x="92" y="35" width="16" height="130" rx="2" fill="currentColor" opacity=".35"/>
-            <path d="M70 60 L130 60 M70 100 L130 100 M70 140 L130 140" stroke="currentColor" stroke-width="2"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Vertical Scanner</h3>
-          <p>Programmable vertical scan hardening with feedback control.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="hscan" data-tilt>
-        <div class="product-visual" style="--accent:#ff9a3d;">
-          <svg viewBox="0 0 200 200">
-            <rect x="20" y="80" width="160" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/>
-            <rect x="35" y="92" width="130" height="16" rx="2" fill="currentColor" opacity=".35"/>
-            <path d="M60 70 L60 130 M100 70 L100 130 M140 70 L140 130" stroke="currentColor" stroke-width="2"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Horizontal Scanner</h3>
-          <p>High-throughput horizontal hardening for shafts &amp; tubes.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="billet" data-tilt>
-        <div class="product-visual" style="--accent:#ff6a3d;">
-          <svg viewBox="0 0 200 200">
-            <rect x="20" y="80" width="160" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
-            <circle cx="60" cy="100" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
-            <circle cx="100" cy="100" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
-            <circle cx="140" cy="100" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
-            <circle cx="60" cy="100" r="6" fill="currentColor"/>
-            <circle cx="100" cy="100" r="6" fill="currentColor"/>
-            <circle cx="140" cy="100" r="6" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Billet Heater</h3>
-          <p>Continuous billet pre-heating for forging applications.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="brazing" data-tilt>
-        <div class="product-visual" style="--accent:#ffa84d;">
-          <svg viewBox="0 0 200 200">
-            <path d="M50 140 L80 100 L100 120 L120 80 L150 140" fill="none" stroke="currentColor" stroke-width="3"/>
-            <circle cx="80" cy="100" r="6" fill="currentColor"/>
-            <circle cx="120" cy="80" r="6" fill="currentColor"/>
-            <path d="M40 150 L160 150" stroke="currentColor" stroke-width="2"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Induction Brazing System</h3>
-          <p>Localized, repeatable joining for assemblies and tubing.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="rectifier" data-tilt>
-        <div class="product-visual" style="--accent:#ffce73;">
-          <svg viewBox="0 0 200 200">
-            <rect x="40" y="60" width="120" height="80" rx="6" fill="none" stroke="currentColor" stroke-width="3"/>
-            <path d="M55 110 L75 90 L95 110 L115 90 L135 110 L145 100" stroke="currentColor" stroke-width="2.5" fill="none"/>
-            <circle cx="55" cy="80" r="3" fill="currentColor"/>
-            <circle cx="145" cy="80" r="3" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Electroplating Rectifier</h3>
-          <p>Stable DC supply for high-uptime plating lines.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="laser-weld" data-tilt>
-        <div class="product-visual" style="--accent:#ff4d6d;">
-          <svg viewBox="0 0 200 200">
-            <rect x="60" y="40" width="80" height="40" rx="6" fill="none" stroke="currentColor" stroke-width="3"/>
-            <path d="M100 80 L100 150" stroke="currentColor" stroke-width="3"/>
-            <path d="M90 150 L110 150 L100 170 Z" fill="currentColor"/>
-            <circle cx="100" cy="60" r="6" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Handheld Laser Welding</h3>
-          <p>Portable, high-precision laser welding for production.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="laser-hard" data-tilt>
-        <div class="product-visual" style="--accent:#ff7a8a;">
-          <svg viewBox="0 0 200 200">
-            <rect x="40" y="40" width="120" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="3"/>
-            <path d="M100 100 L100 140 M85 140 L115 140" stroke="currentColor" stroke-width="3"/>
-            <rect x="50" y="150" width="100" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
-            <circle cx="100" cy="160" r="4" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Laser Hardening Machine</h3>
-          <p>Selective surface hardening with minimal distortion.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="igbt" data-tilt>
-        <div class="product-visual" style="--accent:#9ab8ff;">
-          <svg viewBox="0 0 200 200">
-            <rect x="55" y="55" width="90" height="90" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
-            <path d="M85 30 L85 55 M115 30 L115 55 M85 145 L85 170 M115 145 L115 170 M30 85 L55 85 M30 115 L55 115 M145 85 L170 85 M145 115 L170 115" stroke="currentColor" stroke-width="2"/>
-            <circle cx="100" cy="100" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>IGBT Modules</h3>
-          <p>Insulated Gate Bipolar Transistor power stages.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="hex" data-tilt>
-        <div class="product-visual" style="--accent:#73d3ff;">
-          <svg viewBox="0 0 200 200">
-            <rect x="35" y="70" width="130" height="60" rx="6" fill="none" stroke="currentColor" stroke-width="3"/>
-            <path d="M50 85 H150 M50 100 H150 M50 115 H150" stroke="currentColor" stroke-width="2"/>
-            <path d="M35 100 L20 100 M165 100 L180 100" stroke="currentColor" stroke-width="2.5"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Heat Exchangers</h3>
-          <p>Closed-loop cooling integrated with induction systems.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-
-      <article class="product-card reveal" data-product="filter" data-tilt>
-        <div class="product-visual" style="--accent:#9affb6;">
-          <svg viewBox="0 0 200 200">
-            <path d="M70 40 H130 L100 110 V160 L100 160" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
-            <path d="M85 70 H115" stroke="currentColor" stroke-width="2"/>
-            <circle cx="100" cy="170" r="4" fill="currentColor"/>
-          </svg>
-        </div>
-        <div class="product-body">
-          <h3>Chemical Filters</h3>
-          <p>Process-grade filtration for plating &amp; industrial baths.</p>
-          <span class="learn">View specs →</span>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ========== Capabilities ========== -->
-  <section id="capabilities" class="capabilities">
-    <div class="section-head">
-      <p class="kicker">/03 — Capabilities</p>
-      <h2>Engineered<br/><span class="gradient-text">end to end.</span></h2>
-    </div>
-
-    <div class="cap-grid">
-      <div class="cap-stat reveal">
-        <div class="num" data-target="100" data-suffix="%">0</div>
-        <div class="label">In-house Manufactured</div>
-        <p>Coil design, power electronics, mechanical platform &amp; controls — engineered together.</p>
-      </div>
-      <div class="cap-stat reveal">
-        <div class="num" data-target="24" data-suffix="/7">0</div>
-        <div class="label">Lifecycle Support</div>
-        <p>Installation, commissioning, training, AMC and on-call assistance.</p>
-      </div>
-      <div class="cap-stat reveal">
-        <div class="num" data-target="11" data-suffix="+">0</div>
-        <div class="label">Product Lines</div>
-        <p>Induction, laser, electroplating &amp; ancillary cooling/filtration systems.</p>
-      </div>
-      <div class="cap-stat reveal">
-        <div class="num" data-target="35" data-suffix=" km">0</div>
-        <div class="label">From IGI Airport, Delhi</div>
-        <p>Faridabad facility within easy reach of NCR &amp; northern industrial belt.</p>
-      </div>
-    </div>
-
-    <div class="cap-pillars">
-      <div class="pillar reveal">
-        <span class="pillar-num">01</span>
-        <h4>Custom Engineered</h4>
-        <p>Each platform is sized to the workpiece, duty cycle and process window.</p>
-      </div>
-      <div class="pillar reveal">
-        <span class="pillar-num">02</span>
-        <h4>Process Automation</h4>
-        <p>PLC/HMI control with recipe management and traceability hooks.</p>
-      </div>
-      <div class="pillar reveal">
-        <span class="pillar-num">03</span>
-        <h4>Power Electronics</h4>
-        <p>Solid-state IGBT inverters tuned for stability &amp; thermal headroom.</p>
-      </div>
-      <div class="pillar reveal">
-        <span class="pillar-num">04</span>
-        <h4>Service Network</h4>
-        <p>Spares, retrofits and process consulting from a single OEM partner.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== Live Simulation Console ========== -->
-  <section id="simulation" class="simulation">
-    <div class="section-head">
-      <p class="kicker">/04 — Live Console</p>
-      <h2>Watch the process<br/><span class="gradient-text">come alive.</span></h2>
-      <p class="lead">A real-time visualization of typical induction parameters. Drag the sliders to feel how power, frequency and temperature interact.</p>
-    </div>
-
-    <div class="console">
-      <div class="console-screen">
-        <div class="console-header">
-          <span class="led led-r"></span>
-          <span class="led led-y"></span>
-          <span class="led led-g"></span>
-          <span class="console-title">AB-INDUCTION • PROCESS MONITOR</span>
-          <span class="console-status" id="conStatus">RUNNING</span>
-        </div>
-
-        <div class="dials">
-          <div class="dial">
-            <svg viewBox="0 0 120 120">
-              <circle cx="60" cy="60" r="50" stroke="#1c2230" stroke-width="10" fill="none"/>
-              <circle id="ringFreq" cx="60" cy="60" r="50" stroke="#ff7a18" stroke-width="10" fill="none"
-                stroke-dasharray="314" stroke-dashoffset="100" stroke-linecap="round" transform="rotate(-90 60 60)"/>
-            </svg>
-            <div class="dial-val"><strong id="vFreq">25</strong><em>kHz</em></div>
-            <span class="dial-label">Frequency</span>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-red"><span>Claim Your Free Class</span></a>
+            <a href="#schedule" class="btn btn-ghost"><span>See The Fight Card</span></a>
           </div>
-          <div class="dial">
-            <svg viewBox="0 0 120 120">
-              <circle cx="60" cy="60" r="50" stroke="#1c2230" stroke-width="10" fill="none"/>
-              <circle id="ringTemp" cx="60" cy="60" r="50" stroke="#ff5a3d" stroke-width="10" fill="none"
-                stroke-dasharray="314" stroke-dashoffset="120" stroke-linecap="round" transform="rotate(-90 60 60)"/>
-            </svg>
-            <div class="dial-val"><strong id="vTemp">820</strong><em>°C</em></div>
-            <span class="dial-label">Temperature</span>
-          </div>
-          <div class="dial">
-            <svg viewBox="0 0 120 120">
-              <circle cx="60" cy="60" r="50" stroke="#1c2230" stroke-width="10" fill="none"/>
-              <circle id="ringPow" cx="60" cy="60" r="50" stroke="#ffb84d" stroke-width="10" fill="none"
-                stroke-dasharray="314" stroke-dashoffset="80" stroke-linecap="round" transform="rotate(-90 60 60)"/>
-            </svg>
-            <div class="dial-val"><strong id="vPow">75</strong><em>kW</em></div>
-            <span class="dial-label">Power</span>
+
+          <div class="hero-meta">
+            <div><strong>5903 Allen Rd</strong><span>Allen Park, MI</span></div>
+            <div><strong><a href="tel:+13139899222">(313) 989-9222</a></strong><span>Call or text</span></div>
+            <div><strong>Jesse Bazzi</strong><span>Head coach · Bellator vet</span></div>
           </div>
         </div>
 
-        <div class="waveform">
-          <svg viewBox="0 0 600 120" preserveAspectRatio="none">
-            <path id="wavePath" d="M0 60" stroke="#ff7a18" stroke-width="2" fill="none"/>
-            <path id="wavePath2" d="M0 60" stroke="#ffb84d" stroke-width="1.5" fill="none" opacity=".6"/>
+        <!-- Fight-poster card -->
+        <aside class="fight-poster tilt" aria-label="Tonight's main event">
+          <p class="fp-top">TONIGHT'S MAIN EVENT</p>
+          <div class="fp-bout">
+            <span class="fp-name">YOU</span>
+            <span class="fp-vs">VS</span>
+            <span class="fp-name fp-name-alt">YOUR<br/>EXCUSES</span>
+          </div>
+          <p class="fp-details">3 ROUNDS · BLOOM MMA · ALLEN PARK, MI</p>
+          <p class="fp-note">Winner takes everything.</p>
+          <a href="#contact" class="fp-cta">STEP IN →</a>
+          <span class="fp-corner fp-c1" aria-hidden="true"></span>
+          <span class="fp-corner fp-c2" aria-hidden="true"></span>
+        </aside>
+      </div>
+
+      <a href="#disciplines" class="scroll-indicator" aria-label="Scroll to disciplines"><span></span></a>
+    </section>
+
+    <!-- ===== Ticker ===== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>MMA</span><i>◆</i><span>BOXING</span><i>◆</i><span>MUAY THAI</span><i>◆</i><span>JIU-JITSU</span><i>◆</i><span>WRESTLING</span><i>◆</i><span>YOUTH</span><i>◆</i><span>CONDITIONING</span><i>◆</i><span>OPEN MAT</span><i>◆</i>
+        <span>MMA</span><i>◆</i><span>BOXING</span><i>◆</i><span>MUAY THAI</span><i>◆</i><span>JIU-JITSU</span><i>◆</i><span>WRESTLING</span><i>◆</i><span>YOUTH</span><i>◆</i><span>CONDITIONING</span><i>◆</i><span>OPEN MAT</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ===== ROUND 01 — Disciplines ===== -->
+    <section id="disciplines" class="section disciplines">
+      <div class="section-head">
+        <div class="round-card reveal" aria-hidden="true"><em>ROUND</em><strong>01</strong></div>
+        <h2 class="sec-title reveal">PICK YOUR <em>WEAPON.</em></h2>
+        <p class="lead reveal">Every discipline of the fight game, taught from the ground up. No experience needed — everyone starts as a white belt at something.</p>
+      </div>
+
+      <div class="disc-grid reveal-group">
+        <article class="disc-card tilt">
+          <span class="disc-num">01</span>
+          <div class="disc-icon octa">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 30 V18 q0 -5 4 -5 t4 5 M20 28 V16 q0 -5 4 -5 t4 5 M28 28 V18 q0 -5 4 -5 t4 5 v12 q0 8 -8 10 h-8 q-8 -2 -8 -10"/>
+            </svg>
+          </div>
+          <h3>MMA</h3>
+          <p>The complete game — striking, takedowns and ground work blended into one system. Built for the cage, useful everywhere.</p>
+          <span class="disc-tag">ALL LEVELS</span>
+        </article>
+
+        <article class="disc-card tilt">
+          <span class="disc-num">02</span>
+          <div class="disc-icon octa">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 22 q-2 -12 8 -13 q12 -1 13 10 q1 9 -6 12 l-1 8 h-10 l-1 -7 q-8 -2 -7 -9 q0 -3 4 -3 t4 4"/>
+            </svg>
+          </div>
+          <h3>Boxing</h3>
+          <p>Hands, head movement and footwork — the sweet science from stance and jab to combinations and ring craft.</p>
+          <span class="disc-tag">ALL LEVELS</span>
+        </article>
+
+        <article class="disc-card tilt">
+          <span class="disc-num">03</span>
+          <div class="disc-icon octa">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 40 L22 28 q3 -3 1 -7 l-4 -9 M19 12 l6 10 q2 4 7 3 l10 -3 M30 40 l-6 -8"/>
+            </svg>
+          </div>
+          <h3>Muay Thai</h3>
+          <p>The art of eight limbs — punches, kicks, knees, elbows and the clinch. Power, conditioning and timing.</p>
+          <span class="disc-tag">ALL LEVELS</span>
+        </article>
+
+        <article class="disc-card tilt">
+          <span class="disc-num">04</span>
+          <div class="disc-icon octa">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 20 h36 v8 h-36 z M20 20 l-6 16 M28 20 l6 16 M24 24 v4"/>
+            </svg>
+          </div>
+          <h3>Brazilian Jiu-Jitsu</h3>
+          <p>Leverage beats strength. Positions, sweeps and submissions — gi and no-gi, from your first roll to competition.</p>
+          <span class="disc-tag">GI &amp; NO-GI</span>
+        </article>
+
+        <article class="disc-card tilt">
+          <span class="disc-num">05</span>
+          <div class="disc-icon octa">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="24" cy="20" r="12"/>
+              <path d="M12 20 q-5 0 -5 5 t5 5 M36 20 q5 0 5 5 t-5 5 M17 31 q7 6 14 0 M24 32 v6"/>
+            </svg>
+          </div>
+          <h3>Wrestling</h3>
+          <p>Where fights are decided. Takedowns, top control and scrambles — the strongest base in all of MMA.</p>
+          <span class="disc-tag">ALL LEVELS</span>
+        </article>
+
+        <article class="disc-card tilt">
+          <span class="disc-num">06</span>
+          <div class="disc-icon octa">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M24 42 V22 M24 22 q-12 2 -16 -10 q12 -4 16 10 M24 22 q12 2 16 -10 q-12 -4 -16 10 M16 42 h16"/>
+            </svg>
+          </div>
+          <h3>Youth MMA</h3>
+          <p>Little Blooms — confidence, discipline and anti-bullying skills for kids, in a safe and positive environment.</p>
+          <span class="disc-tag">AGES 5–12</span>
+        </article>
+      </div>
+
+      <p class="disc-extra reveal">PLUS — strength &amp; conditioning, open mats and a competition fight team for those chasing the cage.</p>
+    </section>
+
+    <!-- ===== ROUND 02 — Tale of the Tape ===== -->
+    <section id="why" class="section tape cage">
+      <div class="section-head">
+        <div class="round-card reveal" aria-hidden="true"><em>ROUND</em><strong>02</strong></div>
+        <h2 class="sec-title reveal">THE TALE OF <em>THE TAPE.</em></h2>
+        <p class="lead reveal">Bloom MMA teaches combat sports for self-defense and for stronger bodies and minds. Here's what one year on the mats does.</p>
+      </div>
+
+      <div class="tape-stats reveal-group">
+        <div class="t-stat"><strong data-count="2022" data-plain>0</strong><span>Year founded</span></div>
+        <div class="t-stat"><strong data-count="6" data-suffix="+">0</strong><span>Disciplines, one roof</span></div>
+        <div class="t-stat"><strong>5–65<i>+</i></strong><span>Ages we train</span></div>
+        <div class="t-stat"><strong data-count="100" data-suffix="%">0</strong><span>Beginner friendly</span></div>
+      </div>
+
+      <!-- Tale of the tape board: Day One vs Year One -->
+      <div class="tape-board reveal">
+        <div class="tb-head">
+          <span class="tb-fighter tb-blue">YOU — DAY ONE</span>
+          <span class="tb-vs">TALE OF THE TAPE</span>
+          <span class="tb-fighter tb-red">YOU — YEAR ONE</span>
+        </div>
+
+        <div class="tb-row">
+          <div class="tb-bar tb-left"><i style="--w:35%"></i></div>
+          <span class="tb-label">CARDIO</span>
+          <div class="tb-bar tb-right"><i style="--w:95%"></i></div>
+        </div>
+        <div class="tb-row">
+          <div class="tb-bar tb-left"><i style="--w:30%"></i></div>
+          <span class="tb-label">CONFIDENCE</span>
+          <div class="tb-bar tb-right"><i style="--w:100%"></i></div>
+        </div>
+        <div class="tb-row">
+          <div class="tb-bar tb-left"><i style="--w:10%"></i></div>
+          <span class="tb-label">TECHNIQUE</span>
+          <div class="tb-bar tb-right"><i style="--w:85%"></i></div>
+        </div>
+        <div class="tb-row">
+          <div class="tb-bar tb-left"><i style="--w:90%"></i></div>
+          <span class="tb-label">STRESS</span>
+          <div class="tb-bar tb-right"><i style="--w:15%"></i></div>
+        </div>
+        <div class="tb-row">
+          <div class="tb-bar tb-left"><i style="--w:100%"></i></div>
+          <span class="tb-label">EXCUSES</span>
+          <div class="tb-bar tb-right"><i style="--w:0%"></i></div>
+        </div>
+
+        <p class="tb-verdict">JUDGES' DECISION: <strong>UNANIMOUS.</strong> SHOW UP AND BLOOM.</p>
+      </div>
+
+      <div class="pillars reveal-group">
+        <div class="pillar"><span>01</span><h4>Pro-Level Corner</h4><p>Coached by a fighter who's lived it — amateur circuit to Bellator.</p></div>
+        <div class="pillar"><span>02</span><h4>Family Culture</h4><p>From small children to grandparents — everyone gets coached, nobody gets left out.</p></div>
+        <div class="pillar"><span>03</span><h4>Real Self-Defense</h4><p>Skills that work under pressure, trained the right way — safely and progressively.</p></div>
+        <div class="pillar"><span>04</span><h4>Mind &amp; Body</h4><p>Martial arts as therapy: stress out, discipline in, confidence forever.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== ROUND 03 — Head Coach ===== -->
+    <section id="coach" class="section coach">
+      <div class="section-head">
+        <div class="round-card reveal" aria-hidden="true"><em>ROUND</em><strong>03</strong></div>
+        <h2 class="sec-title reveal">IN YOUR <em>CORNER.</em></h2>
+      </div>
+
+      <div class="coach-wrap">
+        <div class="coach-visual reveal tilt" aria-hidden="true">
+          <div class="coach-frame octa">
+            <svg viewBox="0 0 200 240" class="coach-silhouette">
+              <!-- Stylized fighter in guard stance -->
+              <circle cx="100" cy="46" r="20" fill="currentColor"/>
+              <path d="M100 70 q-26 4 -32 30 l-8 44 q-2 10 8 12 t12 -8 l7 -34 M100 70 q26 4 32 30 l8 44 q2 10 -8 12 t-12 -8 l-7 -34" fill="currentColor"/>
+              <path d="M78 96 q22 -12 44 0 l4 60 h-52 z" fill="currentColor"/>
+              <circle cx="64" cy="148" r="13" fill="currentColor"/>
+              <circle cx="136" cy="148" r="13" fill="currentColor"/>
+              <path d="M82 156 h36 l8 70 h-14 l-12 -44 -12 44 h-14 z" fill="currentColor"/>
+            </svg>
+          </div>
+          <span class="coach-stamp">HEAD COACH · OWNER</span>
+        </div>
+
+        <div class="coach-bio">
+          <p class="coach-kicker reveal">FIGHTING OUT OF ALLEN PARK, MICHIGAN</p>
+          <h3 class="coach-name reveal">JESSE <em>BAZZI</em></h3>
+
+          <div class="coach-chips reveal-group">
+            <span class="chip">AM DEBUT · 2010</span>
+            <span class="chip">PRO DEBUT · 2015</span>
+            <span class="chip chip-red">BELLATOR VETERAN</span>
+            <span class="chip">FOUNDED BLOOM · 2022</span>
+          </div>
+
+          <p class="reveal">Jesse started his amateur MMA career in 2010, turned pro in 2015, and fought his way
+          through high-level promotions all the way to Bellator. In 2022 he brought everything he learned
+          back home and opened Bloom MMA &amp; Fitness.</p>
+
+          <p class="reveal">His goal: build the best fighters the Midwest has ever seen — while being the kind of coach
+          who shows up for his people. Compassionate about every area of health and fitness, Jesse guides his
+          students not only in the cage, but in life itself.</p>
+
+          <blockquote class="coach-quote reveal">
+            “Win or learn — at Bloom, nobody loses.”
+            <cite>— The Bloom corner</cite>
+          </blockquote>
+
+          <a href="#contact" class="btn btn-red reveal"><span>Train With Jesse</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ROUND 04 — Weekly Fight Card (Schedule) ===== -->
+    <section id="schedule" class="section schedule cage">
+      <div class="section-head">
+        <div class="round-card reveal" aria-hidden="true"><em>ROUND</em><strong>04</strong></div>
+        <h2 class="sec-title reveal">THE WEEKLY <em>FIGHT CARD.</em></h2>
+        <p class="lead reveal">Pick a day, pick a class, answer the bell. Times shown are typical — text <a href="tel:+13139899222">(313) 989-9222</a> or check <a href="https://www.instagram.com/bloom_mma/" target="_blank" rel="noopener">@bloom_mma</a> for this week's card.</p>
+      </div>
+
+      <div class="sched reveal">
+        <div class="sched-tabs" role="tablist" aria-label="Day of the week">
+          <button class="sched-tab" role="tab" data-day="1">MON</button>
+          <button class="sched-tab" role="tab" data-day="2">TUE</button>
+          <button class="sched-tab" role="tab" data-day="3">WED</button>
+          <button class="sched-tab" role="tab" data-day="4">THU</button>
+          <button class="sched-tab" role="tab" data-day="5">FRI</button>
+          <button class="sched-tab" role="tab" data-day="6">SAT</button>
+          <button class="sched-tab" role="tab" data-day="0">SUN</button>
+        </div>
+
+        <!-- Edit class times here — each .bout row is one class -->
+        <div class="sched-panel" data-panel="1" role="tabpanel">
+          <div class="bout"><span class="b-time">5:00 PM</span><span class="b-name">Little Blooms — Youth MMA</span><span class="b-tag">AGES 5–12</span></div>
+          <div class="bout"><span class="b-time">6:00 PM</span><span class="b-name">Boxing Fundamentals</span><span class="b-tag">ALL LEVELS</span></div>
+          <div class="bout b-main"><span class="b-time">7:00 PM</span><span class="b-name">MMA — Striking &amp; Takedowns</span><span class="b-tag">MAIN CARD</span></div>
+          <div class="bout"><span class="b-time">8:00 PM</span><span class="b-name">Open Mat</span><span class="b-tag">MEMBERS</span></div>
+        </div>
+        <div class="sched-panel" data-panel="2" role="tabpanel">
+          <div class="bout"><span class="b-time">5:00 PM</span><span class="b-name">Little Blooms — Youth BJJ</span><span class="b-tag">AGES 5–12</span></div>
+          <div class="bout"><span class="b-time">6:00 PM</span><span class="b-name">Muay Thai</span><span class="b-tag">ALL LEVELS</span></div>
+          <div class="bout b-main"><span class="b-time">7:00 PM</span><span class="b-name">Brazilian Jiu-Jitsu</span><span class="b-tag">MAIN CARD</span></div>
+          <div class="bout"><span class="b-time">8:00 PM</span><span class="b-name">Wrestling for MMA</span><span class="b-tag">ALL LEVELS</span></div>
+        </div>
+        <div class="sched-panel" data-panel="3" role="tabpanel">
+          <div class="bout"><span class="b-time">5:00 PM</span><span class="b-name">Little Blooms — Youth MMA</span><span class="b-tag">AGES 5–12</span></div>
+          <div class="bout"><span class="b-time">6:00 PM</span><span class="b-name">Boxing — Bagwork &amp; Combos</span><span class="b-tag">ALL LEVELS</span></div>
+          <div class="bout b-main"><span class="b-time">7:00 PM</span><span class="b-name">MMA — Ground Game</span><span class="b-tag">MAIN CARD</span></div>
+          <div class="bout"><span class="b-time">8:00 PM</span><span class="b-name">Sparring</span><span class="b-tag">COACH APPROVAL</span></div>
+        </div>
+        <div class="sched-panel" data-panel="4" role="tabpanel">
+          <div class="bout"><span class="b-time">5:00 PM</span><span class="b-name">Little Blooms — Youth BJJ</span><span class="b-tag">AGES 5–12</span></div>
+          <div class="bout"><span class="b-time">6:00 PM</span><span class="b-name">Muay Thai — Clinch &amp; Kicks</span><span class="b-tag">ALL LEVELS</span></div>
+          <div class="bout b-main"><span class="b-time">7:00 PM</span><span class="b-name">No-Gi Jiu-Jitsu</span><span class="b-tag">MAIN CARD</span></div>
+          <div class="bout"><span class="b-time">8:00 PM</span><span class="b-name">Fight Team Practice</span><span class="b-tag">INVITE ONLY</span></div>
+        </div>
+        <div class="sched-panel" data-panel="5" role="tabpanel">
+          <div class="bout"><span class="b-time">5:00 PM</span><span class="b-name">Youth Open Mat</span><span class="b-tag">AGES 5–12</span></div>
+          <div class="bout"><span class="b-time">6:00 PM</span><span class="b-name">Strength &amp; Conditioning</span><span class="b-tag">ALL LEVELS</span></div>
+          <div class="bout b-main"><span class="b-time">7:00 PM</span><span class="b-name">Open Mat — All Disciplines</span><span class="b-tag">EVERYONE</span></div>
+        </div>
+        <div class="sched-panel" data-panel="6" role="tabpanel">
+          <div class="bout"><span class="b-time">10:00 AM</span><span class="b-name">Little Blooms — Youth MMA</span><span class="b-tag">AGES 5–12</span></div>
+          <div class="bout b-main"><span class="b-time">11:00 AM</span><span class="b-name">MMA — All Levels</span><span class="b-tag">MAIN CARD</span></div>
+          <div class="bout"><span class="b-time">12:00 PM</span><span class="b-name">Open Mat</span><span class="b-tag">MEMBERS</span></div>
+        </div>
+        <div class="sched-panel" data-panel="0" role="tabpanel">
+          <div class="bout b-rest"><span class="b-time">ALL DAY</span><span class="b-name">Rest &amp; Recover — even champions take rest days</span><span class="b-tag">RECOVERY</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ROUND 05 — Round Timer ===== -->
+    <section id="timer" class="section timer-sec">
+      <div class="section-head">
+        <div class="round-card reveal" aria-hidden="true"><em>ROUND</em><strong>05</strong></div>
+        <h2 class="sec-title reveal">TRAIN LIKE <em>YOU FIGHT.</em></h2>
+        <p class="lead reveal">A real fight-round timer — use it for bagwork, shadowboxing or conditioning at home. Hit start and answer the bell.</p>
+      </div>
+
+      <div class="timer reveal" id="timerScreen">
+        <div class="timer-display">
+          <svg class="timer-ring" viewBox="0 0 200 200" aria-hidden="true">
+            <polygon points="60,6 140,6 194,60 194,140 140,194 60,194 6,140 6,60" fill="none" stroke="#222228" stroke-width="6"/>
+            <polygon id="tRing" points="60,6 140,6 194,60 194,140 140,194 60,194 6,140 6,60" fill="none" stroke="#e31b23" stroke-width="6" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0" stroke-linecap="round"/>
           </svg>
+          <div class="timer-core">
+            <span class="t-phase" id="tPhase">READY</span>
+            <span class="t-clock" id="tDisplay">5:00</span>
+            <span class="t-round" id="tRound">RD 1 / 3</span>
+          </div>
         </div>
 
-        <div class="readouts">
-          <div><span>Coil Current</span><strong id="vCur">312 A</strong></div>
-          <div><span>Cooling Flow</span><strong id="vFlow">42 L/min</strong></div>
-          <div><span>Cycle</span><strong id="vCycle">#0042</strong></div>
-          <div><span>Status</span><strong>NOMINAL</strong></div>
-        </div>
-      </div>
-
-      <div class="console-controls">
-        <label>
-          <span>Frequency <em id="lFreq">25 kHz</em></span>
-          <input type="range" id="sFreq" min="5" max="200" value="25"/>
-        </label>
-        <label>
-          <span>Power <em id="lPow">75 kW</em></span>
-          <input type="range" id="sPow" min="5" max="500" value="75"/>
-        </label>
-        <label>
-          <span>Setpoint <em id="lTemp">820 °C</em></span>
-          <input type="range" id="sTemp" min="200" max="1300" value="820"/>
-        </label>
-        <p class="console-note">Visualization for demonstration purposes — values illustrate typical operating ranges of induction systems.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== Global Presence (Map) ========== -->
-  <section id="presence" class="presence">
-    <div class="section-head">
-      <p class="kicker">/05 — Presence</p>
-      <h2>Engineered in India.<br/><span class="gradient-text">Deployed across industries.</span></h2>
-    </div>
-
-    <div class="presence-wrap">
-      <div class="map-card reveal">
-        <svg class="india-map" viewBox="0 0 600 700" aria-label="Map of India">
-          <!-- Highly stylized India outline -->
-          <defs>
-            <linearGradient id="land" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0%" stop-color="#1a2235"/>
-              <stop offset="100%" stop-color="#0c1220"/>
-            </linearGradient>
-            <radialGradient id="pulseGrad">
-              <stop offset="0%" stop-color="#ff7a18" stop-opacity="1"/>
-              <stop offset="100%" stop-color="#ff7a18" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <path fill="url(#land)" stroke="#2a3550" stroke-width="1.5" d="M210 60 L260 50 L300 70 L350 60 L400 90 L430 130 L470 150 L490 200 L470 240 L430 270 L420 320 L450 360 L470 410 L450 460 L420 510 L380 560 L340 600 L300 640 L260 620 L240 580 L220 540 L200 510 L180 470 L150 430 L130 380 L120 330 L130 280 L150 230 L160 180 L180 130 Z"/>
-          <!-- Faridabad pin (approximate position in northern India) -->
-          <g class="pin" transform="translate(290 200)">
-            <circle r="22" fill="url(#pulseGrad)" class="pulse"/>
-            <circle r="8" fill="#ff7a18"/>
-            <circle r="3" fill="#fff8e6"/>
-          </g>
-          <text x="320" y="200" fill="#ffd791" font-family="Inter" font-size="14" font-weight="600">Faridabad — HQ</text>
-          <text x="320" y="220" fill="#a4adc5" font-family="Inter" font-size="11">Bhakri Industrial Area</text>
-        </svg>
-
-        <div class="map-info">
-          <h3>Headquartered in Faridabad</h3>
-          <p>Bhakri Industrial Area · Approx. 35 km from IGI Airport, Delhi.</p>
-          <ul class="hq-list">
-            <li><span>·</span> Manufacturing &amp; assembly</li>
-            <li><span>·</span> Engineering &amp; controls</li>
-            <li><span>·</span> Service &amp; spares</li>
-          </ul>
+        <div class="timer-controls">
+          <div class="t-selects">
+            <label><span>ROUNDS</span>
+              <select id="selRounds">
+                <option value="1">1 — Quick scrap</option>
+                <option value="3" selected>3 — Main card</option>
+                <option value="5">5 — Championship</option>
+              </select>
+            </label>
+            <label><span>ROUND LENGTH</span>
+              <select id="selRound">
+                <option value="120">2:00 — Amateur</option>
+                <option value="180">3:00 — Boxing</option>
+                <option value="300" selected>5:00 — MMA</option>
+              </select>
+            </label>
+            <label><span>REST</span>
+              <select id="selRest">
+                <option value="30">0:30</option>
+                <option value="60" selected>1:00 — Standard</option>
+              </select>
+            </label>
+          </div>
+          <div class="t-buttons">
+            <button class="btn btn-red" id="tStart"><span>Start</span></button>
+            <button class="btn btn-ghost" id="tReset"><span>Reset</span></button>
+          </div>
+          <p class="t-note">🔔 Bell sounds on round start &amp; end. Protect yourself at all times.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ========== Contact ========== -->
-  <section id="contact" class="contact">
-    <div class="section-head">
-      <p class="kicker">/06 — Contact</p>
-      <h2>Let's engineer your<br/><span class="gradient-text">next thermal line.</span></h2>
-    </div>
-
-    <div class="contact-wrap">
-      <div class="contact-info reveal">
-        <div class="info-block">
-          <span class="info-label">Phone</span>
-          <a class="info-value" href="tel:+919891964848">+91 98919 64848</a>
-        </div>
-        <div class="info-block">
-          <span class="info-label">Address</span>
-          <p class="info-value">Bhakri Industrial Area,<br/>Faridabad, India</p>
-        </div>
-        <div class="info-block">
-          <span class="info-label">Region</span>
-          <p class="info-value">~ 35 km from IGI Airport, Delhi</p>
-        </div>
-        <div class="info-block">
-          <span class="info-label">Brand</span>
-          <p class="info-value">AB Induction · Advanced Induction Heating Machine Technology</p>
-        </div>
-
-        <div class="map-embed">
-          <iframe
-            title="Faridabad location"
-            src="https://www.google.com/maps?q=Bhakri+Industrial+Area+Faridabad&output=embed"
-            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
+    <!-- ===== ROUND 06 — Memberships ===== -->
+    <section id="memberships" class="section plans cage">
+      <div class="section-head">
+        <div class="round-card reveal" aria-hidden="true"><em>ROUND</em><strong>06</strong></div>
+        <h2 class="sec-title reveal">CHOOSE YOUR <em>CORNER.</em></h2>
+        <p class="lead reveal">Affordable rates for everyone, and free consultations with experienced trainers. Call or text for current pricing — no pressure, ever.</p>
       </div>
 
-      <form class="contact-form reveal" id="contactForm" novalidate>
-        <h3>Tell us about your process</h3>
-        <p>Workpiece, throughput, current heat-treatment method — we'll respond with a recommendation.</p>
+      <div class="plan-grid reveal-group">
+        <article class="plan tilt">
+          <div class="plan-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18 h32 v8 h-32 z M24 18 v22 M10 26 v14 h28 v-14 M16 18 q-6 -2 -4 -8 q6 -2 12 8 M32 18 q6 -2 4 -8 q-6 -2 -12 8"/></svg>
+          </div>
+          <h3>First Class</h3>
+          <p class="plan-price">FREE</p>
+          <p>Walk in, glove up, try any class on the card. No commitment — just see if Bloom is your gym.</p>
+          <a href="#contact" class="plan-cta">CLAIM IT →</a>
+        </article>
 
-        <label>
-          <span>Name</span>
-          <input type="text" name="name" required placeholder="Your full name"/>
-        </label>
-        <label>
-          <span>Company</span>
-          <input type="text" name="company" placeholder="Company / plant"/>
-        </label>
-        <label>
-          <span>Email</span>
-          <input type="email" name="email" required placeholder="you@company.com"/>
-        </label>
-        <label>
-          <span>Phone</span>
-          <input type="tel" name="phone" placeholder="+91 ..."/>
-        </label>
-        <label class="full">
-          <span>Application</span>
-          <textarea name="message" rows="4" placeholder="Workpiece, material, current process, throughput..."></textarea>
-        </label>
-        <button type="submit" class="btn btn-primary">
-          Send Enquiry
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <p class="form-status" id="formStatus" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
+        <article class="plan plan-hot tilt">
+          <span class="plan-ribbon">FAN FAVORITE</span>
+          <div class="plan-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 h40 v8 h-40 z"/><circle cx="24" cy="24" r="9"/><path d="M24 20 l1.5 3 3 .5 -2 2.2 .5 3.3 -3 -1.6 -3 1.6 .5 -3.3 -2 -2.2 3 -.5 z"/></svg>
+          </div>
+          <h3>All-Access</h3>
+          <p class="plan-price">UNLIMITED</p>
+          <p>Every class, every discipline, every week — MMA, boxing, Muay Thai, BJJ, wrestling and open mats.</p>
+          <a href="#contact" class="plan-cta">GET RATES →</a>
+        </article>
 
-  <!-- ========== Footer ========== -->
-  <footer class="site-footer">
+        <article class="plan tilt">
+          <div class="plan-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="6"/><circle cx="34" cy="14" r="6"/><circle cx="24" cy="22" r="5"/><path d="M4 40 q0 -12 10 -12 t10 10 M44 40 q0 -12 -10 -12 t-10 10 M17 40 q0 -9 7 -9 t7 9"/></svg>
+          </div>
+          <h3>Family Plan</h3>
+          <p class="plan-price">DISCOUNTED</p>
+          <p>Train together. Family discounts when multiple members join — kids classes and adult classes side by side.</p>
+          <a href="#contact" class="plan-cta">GET RATES →</a>
+        </article>
+
+        <article class="plan tilt">
+          <div class="plan-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4 l16 6 v12 q0 14 -16 22 q-16 -8 -16 -22 v-12 z"/><path d="M24 16 l2.4 4.8 5.6 .8 -4 4 1 5.4 -5 -2.6 -5 2.6 1 -5.4 -4 -4 5.6 -.8 z"/></svg>
+          </div>
+          <h3>Heroes Rate</h3>
+          <p class="plan-price">DISCOUNTED</p>
+          <p>First responder discounts — you protect the 313, we'll keep you fight-ready. Thank you for your service.</p>
+          <a href="#contact" class="plan-cta">GET RATES →</a>
+        </article>
+      </div>
+
+      <p class="plans-note reveal">Current rates by phone: <a href="tel:+13139899222"><strong>(313) 989-9222</strong></a> — or stop by <strong>5903 Allen Rd, Allen Park</strong>.</p>
+    </section>
+
+    <!-- ===== FINAL ROUND — Contact ===== -->
+    <section id="contact" class="section contact">
+      <div class="section-head">
+        <div class="round-card round-card-final reveal" aria-hidden="true"><em>FINAL</em><strong>RD</strong></div>
+        <h2 class="sec-title reveal">ANSWER <em>THE BELL.</em></h2>
+        <p class="lead reveal">Your first class is free. Send the form, call, text or just walk in — we'll get you on the mats.</p>
+      </div>
+
+      <div class="contact-wrap">
+        <div class="contact-info reveal">
+          <div class="info-block">
+            <span class="info-label">THE GYM</span>
+            <p class="info-value">5903 Allen Rd<br/>Allen Park, MI 48101</p>
+          </div>
+          <div class="info-block">
+            <span class="info-label">CALL / TEXT</span>
+            <a class="info-value" href="tel:+13139899222">(313) 989-9222</a>
+          </div>
+          <div class="info-block">
+            <span class="info-label">EMAIL</span>
+            <a class="info-value" href="mailto:bloommma313@gmail.com">bloommma313@gmail.com</a>
+          </div>
+          <div class="info-block">
+            <span class="info-label">FOLLOW THE TEAM</span>
+            <div class="socials">
+              <a href="https://www.instagram.com/bloom_mma/" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+                <span>@bloom_mma</span>
+              </a>
+              <a href="https://www.facebook.com/p/Bloom-MMA-Fitness-100085902660510/" target="_blank" rel="noopener" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3 h-2.5 A4.5 4.5 0 0 0 8 7.5 V10 H5.5 v4 H8 v7 h4 v-7 h2.7 l.8 -4 H12 V7.5 A1.5 1.5 0 0 1 13.5 6 H15 z"/></svg>
+                <span>Bloom MMA &amp; Fitness</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-embed octa-soft">
+            <iframe
+              title="Bloom MMA & Fitness — 5903 Allen Rd, Allen Park, MI"
+              src="https://www.google.com/maps?q=5903+Allen+Rd,+Allen+Park,+MI+48101&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <h3>BOOK YOUR FREE CLASS</h3>
+          <p>Tell us who's stepping in and what you want to train — we'll reply with your first class time.</p>
+
+          <label>
+            <span>NAME *</span>
+            <input type="text" name="name" required placeholder="Your name" autocomplete="name"/>
+          </label>
+          <label>
+            <span>PHONE</span>
+            <input type="tel" name="phone" placeholder="(313) ..." autocomplete="tel"/>
+          </label>
+          <label>
+            <span>EMAIL *</span>
+            <input type="email" name="email" required placeholder="you@email.com" autocomplete="email"/>
+          </label>
+          <label>
+            <span>DISCIPLINE</span>
+            <select name="discipline">
+              <option>MMA</option>
+              <option>Boxing</option>
+              <option>Muay Thai</option>
+              <option>Brazilian Jiu-Jitsu</option>
+              <option>Wrestling</option>
+              <option>Youth MMA (ages 5–12)</option>
+              <option>Not sure yet — coach's pick</option>
+            </select>
+          </label>
+          <label class="full">
+            <span>ANYTHING WE SHOULD KNOW?</span>
+            <textarea name="message" rows="4" placeholder="Experience level, goals, who's joining (kids, family)..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-red"><span>Send It — Free Class</span></button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer cage">
     <div class="footer-top">
       <div class="footer-brand">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40" width="32" height="32">
-            <circle cx="20" cy="20" r="18" fill="none" stroke="#ff7a18" stroke-width="2"/>
-            <path d="M11 26 L20 9 L29 26 M14.5 20 H25.5" stroke="#ffb84d" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <svg viewBox="0 0 64 64" width="40" height="40">
+            <polygon points="20,3 44,3 61,20 61,44 44,61 20,61 3,44 3,20" fill="none" stroke="#e31b23" stroke-width="4"/>
+            <path d="M22 40 V26 q0 -6 5 -6 t5 6 M32 40 V26 q0 -6 5 -6 t5 6 v14" fill="none" stroke="#f4f2ee" stroke-width="3.5" stroke-linecap="round"/>
           </svg>
         </span>
-        <h4>AB Induction</h4>
-        <p>Advanced Induction Heating Machine Technology.<br/>Faridabad, India.</p>
+        <h4>BLOOM MMA &amp; FITNESS</h4>
+        <p>Where fighters bloom. Combat sports for self-defense, stronger bodies and stronger minds — Allen Park, MI.</p>
       </div>
       <div class="footer-cols">
         <div>
-          <h5>Explore</h5>
-          <a href="#industries">Industries</a>
-          <a href="#products">Products</a>
-          <a href="#capabilities">Capabilities</a>
+          <h5>THE GYM</h5>
+          <a href="#disciplines">Disciplines</a>
+          <a href="#schedule">Fight Card</a>
+          <a href="#memberships">Memberships</a>
+          <a href="#coach">Coach Bazzi</a>
         </div>
         <div>
-          <h5>Connect</h5>
-          <a href="tel:+919891964848">+91 98919 64848</a>
-          <a href="#contact">Contact form</a>
-          <a href="#presence">Visit us</a>
+          <h5>STEP IN</h5>
+          <a href="tel:+13139899222">(313) 989-9222</a>
+          <a href="mailto:bloommma313@gmail.com">bloommma313@gmail.com</a>
+          <a href="#contact">Free first class</a>
         </div>
         <div>
-          <h5>Brand</h5>
-          <a href="#hero">AB Induction</a>
-          <a href="#simulation">Live Console</a>
+          <h5>THE TEAM</h5>
+          <a href="https://www.instagram.com/bloom_mma/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/p/Bloom-MMA-Fitness-100085902660510/" target="_blank" rel="noopener">Facebook</a>
         </div>
       </div>
     </div>
     <div class="footer-base">
-      <p>© <span id="year"></span> AB Induction. All rights reserved.</p>
-      <p>Designed as a premium digital experience.</p>
+      <p>© <span id="year"></span> Bloom MMA &amp; Fitness · 5903 Allen Rd, Allen Park, MI</p>
+      <p>BORN &amp; BUILT IN THE 313 🥊</p>
     </div>
-    <div class="watermark" aria-hidden="true">AB</div>
+    <div class="watermark" aria-hidden="true">BLOOM</div>
   </footer>
-
-  <!-- ========== Product Modal ========== -->
-  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="modal-backdrop" data-close></div>
-    <div class="modal-card">
-      <button class="modal-close" data-close aria-label="Close">×</button>
-      <div class="modal-visual" id="modalVisual"></div>
-      <div class="modal-body">
-        <p class="kicker" id="modalKicker">Product</p>
-        <h3 id="modalTitle">Product</h3>
-        <p id="modalDesc">Description</p>
-        <ul id="modalList" class="modal-list"></ul>
-        <a class="btn btn-primary" href="#contact" data-close>Request a Quote</a>
-      </div>
-    </div>
-  </div>
 
   <script src="script.js"></script>
 </body>
